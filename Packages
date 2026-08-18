@@ -37,6 +37,25 @@ Depiction: http://cydia.gsm.vn/t3858/
 Name: Applocker Việt
 Sponsor: Cydia.vn Blog's <http://cydia.vn/>
 
+Package: vn.gsm.cydiaios7
+Version: 1.0-1
+Architecture: iphoneos-arm
+Maintainer: !CydiaVn-Tools
+Installed-Size: 45
+Depends: gsmicon, mobilesubstrate (>= 0.9.5000)
+Filename: ./cydiavn7_1.0-1.deb
+Size: 94684
+MD5sum: 7c998ba4d75ce81ab1616b6409c44087
+SHA1: c3dc4790d4309c513d3eb9fca3bad6816e365292
+SHA256: 692677059868f24fad838ac2d14bd0e23d5092b5b1b8397baa64d22dc9a706fe
+Section: !GSMVN-VietHoa
+Homepage: http://cydia.vn/
+Description: Cydia icon phong cách iOS 7.
+Author: Cydia.vn <repo@cydia.vn>
+Depiction: http://cydia.gsm.vn/t2365/
+Name: CydiaVn iOS 7
+Sponsor: Cydia.vn Blog's <http://cydia.vn/>
+
 Package: vn.gsm.iblacklist-vi
 Version: 6.1
 Architecture: iphoneos-arm
