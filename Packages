@@ -1,0 +1,116 @@
+Package: vn.gsm.anyring-vi
+Version: 5.40
+Architecture: iphoneos-arm
+Maintainer: Thieu.Bocap <repo@cydia.vn>
+Installed-Size: 10
+Depends: gsmicon, vn.gsm.anyring
+Filename: ./anyring_5.40_vi.deb
+Size: 6912
+MD5sum: cdce50ff02c95f607eb8b79d0a4727d9
+SHA1: 315b5066b96d08947ce96697f94393cff3e66b89
+SHA256: f14249bd27030baf7d65c7445b17e97bc23b552e699580db9557b39b72e28948
+Section: !GSMVN-VietHoa
+Homepage: http://cydia.vn/
+Description: Viet Langpack for Anyring
+Author: AnyRing
+Depiction: http://cydia.gsm.vn/t2345/
+Icon: file:///Applications/AnyRing.app/icon.png
+Name: AnyRing Viet
+Sponsor: iPhone GSM.VN <http://gsm.vn/f339/>
+
+Package: vn.gsm.applockerviet
+Version: 2.2.5
+Architecture: iphoneos-arm
+Maintainer: Cydia.vn <repo@cydia.vn>
+Installed-Size: 12
+Depends: vn.gsm.applocker | com.nnfyrbsnss.applocker
+Filename: ./applockerviet_2.2.5a.deb
+Size: 3820
+MD5sum: 613d7ca5c4e35ea69051953389ab315e
+SHA1: c1ab446c8469455933decd6f721d4ff2723bf0cc
+SHA256: 5c2d84cd888b482f9129b149e095a6d0fa2ee01e02f92ee4cb16a640fda1047c
+Section: !GSMVN-VietHoa
+Homepage: http://cydia.vn/
+Description: Gói ngôn ngữ tiếng Việt cho Applocker.
+Author: Nguyen.aiti <nguyen.aiti@gmail.com>
+Depiction: http://cydia.gsm.vn/t3858/
+Name: Applocker Việt
+Sponsor: Cydia.vn Blog's <http://cydia.vn/>
+
+Package: vn.gsm.iblacklist-vi
+Version: 6.1
+Architecture: iphoneos-arm
+Maintainer: Thieu.Bocap <repo@cydia.vn>
+Depends: gsmicon, vn.gsm.iblacklist | iblacklist
+Filename: ./iblacklist_6.1_vi.deb
+Size: 12348
+MD5sum: a1f7d56a7dc40cf15685f06666e64c2a
+SHA1: 8b7a514cc4192f8ea43e5ebe42f658bc52d738df
+SHA256: 09e235587c1a078c9161bbcb2d738be0a614c8b6ad3cfcf6be51421ee03106bf
+Section: !GSMVN-VietHoa
+Homepage: http://cydia.vn/
+Description: Gói ngôn ngữ tiếng Việt cho iBlackList
+Author: Cydia.vn <repo@cydia.vn>
+Depiction: http://cydia.gsm.vn/t2346/
+Icon: file:///Applications/iBlacklist.app/icon001.png
+Name: iBlacklist Viet
+Sponsor: iPhone GSM.VN <http://gsm.vn/f339/>
+
+Package: vn.gsm.iprotect-vi
+Version: 2.7
+Architecture: iphoneos-arm
+Maintainer: Thieu.Bocap <repo@cydia.vn>
+Installed-Size: 14
+Depends: gsmicon, vn.gsm.iprotect
+Filename: ./iprotect_2.7-vi.deb
+Size: 2286
+MD5sum: 901a1449e9db0917b57d70ff6371f6ef
+SHA1: 71d40c9cf2d0d1fea51b22747d18541f141805fc
+SHA256: 3add8491e934a121c8968531a986e680c5dfe5637abfcbb71c3ecbbb6fcef367
+Section: !GSMVN-VietHoa
+Homepage: http://cydia.vn/
+Description: Gói ngôn ngữ Tiếng Việt cho iProtect.
+Author: Aqua Sta
+Depiction: http://cydia.gsm.vn/t392/
+Icon: file:///Applications/iProtect.app/icon.png
+Name: iProtect Viet
+Sponsor: iPhone GSM.VN <http://gsm.vn/f339/>
+
+Package: vn.gsm.kuaidial-vi
+Version: 0.3.0a4-44
+Architecture: iphoneos-arm
+Maintainer: Cydia.vn <repo@cydia.vn>
+Installed-Size: 2800
+Depends: gsmicon, mobilesubstrate, preferenceloader, firmware (>= 4.0)
+Conflicts: vn.gsm.kuaidial, kuaidial-beta
+Filename: ./kuaidial-beta_0.3.0a4-44_vi.deb
+Size: 655482
+MD5sum: 9f34ee52600a5aef577a1d02cc201894
+SHA1: 28a4770f09b27962a7c5f0fdf4c85bfc8a24eceb
+SHA256: 86cda866b5022aae5bb2c53ecd5bb93bda9c157a15aedcceafc4c9d198923d65
+Section: !GSMVN-VietHoa
+Description: KuaiDial là một tiện ích cho MobilePhone.app và MobileSMS.app
+Author: SpikeLin <linspike@gmail.com>
+Depiction: http://cydia.gsm.vn/t2349/
+Name: KuaiDial Việt Hóa
+Sponsor: Cydia.vn Blog's <http://cydia.vn/>
+
+Package: vn.gsm.libactivator-vi
+Version: 1.8.3
+Architecture: iphoneos-arm
+Maintainer: Thieu.Bocap <repo@cydia.vn>
+Installed-Size: 45
+Depends: gsmicon, libactivator (>= 1.8.3)
+Filename: ./activatorviet_1.8.3.deb
+Size: 9288
+MD5sum: 754b78d9bcbcd4d23b128823d8f3841d
+SHA1: 0ceb6daeff7a598e0b4f569a772fb2893ac541fa
+SHA256: 8207ef44625d2e9c7f064b49f3f3ea2b921eea44856ca78cf987738fcba088ed
+Section: !GSMVN-VietHoa
+Homepage: http://cydia.vn/
+Description: Gói ngôn ngữ tiếng Việt cho Activator 1.8.3.
+Author: Cydia.vn <repo@cydia.vn>
+Depiction: http://cydia.gsm.vn/t2365/
+Name: Activator Việt
+Sponsor: Cydia.vn Blog's <http://cydia.vn/>
+
